@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stirwellapp.github.io/sitemap.xml
